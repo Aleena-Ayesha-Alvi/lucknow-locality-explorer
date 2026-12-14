@@ -26,7 +26,7 @@ An interactive, map-first React + TypeScript app for comparing 18 Lucknow neighb
 
 ## Tech
 
-React 19 · TypeScript · Vite · Leaflet / React-Leaflet · CARTO + OpenStreetMap tiles · Vitest · GitHub Pages
+React 19 · TypeScript · Vite · Leaflet / React-Leaflet · OpenStreetMap tiles · Vitest · GitHub Pages
 
 ## Run
 
